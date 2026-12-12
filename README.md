@@ -24,8 +24,8 @@
 
 ```sh
 mise install
-mise run setup   # npm-зависимости и git-хуки
-npm run dev
+mise run setup   # зависимости и git-хуки
+pnpm dev
 ```
 
 ## Проверки
