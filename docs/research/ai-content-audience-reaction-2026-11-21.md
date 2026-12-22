@@ -8,7 +8,7 @@
 
 ### Brüns и Meißner: помощь и замена человека различаются
 
-- **Источник:** [Do you create your content yourself?](https://doi.org/10.1016/j.jretconser.2024.103790), Journal of Retailing and Consumer Services, 79, 2024; [авторская запись TUM](https://portal.fis.tum.de/de/publications/do-you-create-your-content-yourself-using-generative-artificial-i/).
+- **Источник:** [Do you create your content yourself?](https://doi.org/10.1016/j.jretconser.2024.103790), Journal of Retailing and Consumer Services, 79, 2024.
 - **Метод и результат:** три эксперимента. В Study 3, N=190 Prolific, участники представляли, что любимый инфлюенсер не использует AI, использует помощь на отдельных этапах либо полностью автоматизирует выпуск. Автоматизация оценивалась хуже помощи по аутентичности, достоверности постов, намерению рекомендовать и шкале лояльности. Помощь также уступала отсутствию AI.
 - **Ограничение:** сценарии и самоотчёты, не реальные продажи или отписки. Abstract прочитан на TUM; разделы 5.1–5.2 сверены по поисковому представлению полного текста [самой статьи на университетском сервере](https://www.fer.unizg.hr/_download/repository/7_Do_You_Create_Your_Content_Yourself_Using_Artificial_Intelligence_for_Social_Media_Content_Creation_Diminishes_Perceived_Brand_Authenticity.pdf); прямое открытие PDF заблокировано. Проверено 21.11.2026.
 
