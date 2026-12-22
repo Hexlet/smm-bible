@@ -7,6 +7,7 @@ import '@mokevnin/vitepress-mermaid/style.css'
 import CommunityCta from './CommunityCta.vue'
 import DocCta from './DocCta.vue'
 import HexletCourses from './HexletCourses.vue'
+import LinkPreviewExample from './LinkPreviewExample.vue'
 import SiteFooter from './SiteFooter.vue'
 import { setupMetrika } from './metrika.js'
 import './style.css'
@@ -22,6 +23,7 @@ export default {
       'layout-bottom': () => h(SiteFooter),
     }),
   enhanceApp({ app, router }) {
+    app.component('LinkPreviewExample', LinkPreviewExample)
     enhanceAppWithMermaid(app)
     setupMetrika(router)
   },

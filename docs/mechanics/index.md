@@ -26,6 +26,7 @@ description: "Каталог приёмов роста: ссылки, публи
 - [Ссылки в профиле и публикациях](/mechanics/links/profile).
 - [Ссылка в комментарии](/mechanics/links/comments).
 - [Подводка к ссылке и призыв к действию](/mechanics/links/calls-to-action).
+- [Превью ссылок в соцсетях и мессенджерах](/mechanics/links/previews).
 - [Закрепы, стартовые материалы и меню](/mechanics/links/pinned-posts).
 - [Материал или страница после перехода](/mechanics/links/landing).
 

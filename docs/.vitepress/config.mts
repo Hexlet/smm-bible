@@ -341,6 +341,7 @@ const mechanicsSidebar: DefaultTheme.SidebarItem[] = [
       { text: 'Ссылки в профиле и публикациях', link: '/mechanics/links/profile' },
       { text: 'Ссылка в комментарии', link: '/mechanics/links/comments' },
       { text: 'Подводка к ссылке и призыв к действию', link: '/mechanics/links/calls-to-action' },
+      { text: 'Превью ссылок в соцсетях и мессенджерах', link: '/mechanics/links/previews' },
       { text: 'Закрепы, стартовые материалы и меню', link: '/mechanics/links/pinned-posts' },
       { text: 'Материал или страница после перехода', link: '/mechanics/links/landing' },
     ],
