@@ -25,3 +25,9 @@
 Для `docs/content/ai-content.md` и двух подборок об AI сверена аннотация [Brüns и Meißner, 2024](https://doi.org/10.1016/j.jretconser.2024.103790) в Journal of Retailing and Consumer Services, том 79, статья 103790. Авторы описывают три эксперимента, роль воспринимаемой подлинности бренда и более слабую отрицательную реакцию при использовании AI в помощь человеку. Вместо недоступной записи TUM в ссылках использован DOI той же статьи. Численные оценки и новые выводы о поведении покупателей не добавлялись.
 
 Для [подборки о вовлечении](in-post-engagement-2026-11-22.md) повторно открыта [запись Duke об эксперименте Mochon и соавторов](https://scholars.duke.edu/publication/1252550), Journal of Marketing Research, 2017, том 54, выпуск 2. Аннотация различает органическое взаимодействие и платное продвижение постов. После тайм-аута в GitHub Actions страница ответила HTTP 200. Ссылку сохранили.
+
+## Рекомендации OWASP и подборка Effie
+
+В [подборке об AI для аналитики](ai-work-and-perception-2026-11-21.md) ссылки на рекомендации OWASP 2025 года теперь ведут в официальный репозиторий проекта. В [LLM05](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM05_ImproperOutputHandling.md) сверен раздел о проверке вывода модели, в [LLM06](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM06_ExcessiveAgency.md) — раздел об ограничении функций и прав инструментов. Сайт проекта возвращал HTTP 403 при автоматической проверке.
+
+Для [общей подборки](general.md) по ссылке из [сообщения Effie Awards Europe от 15 декабря 2026 года](https://www.effie-europe.com/2026/12/15/never-stop-learning-explore-the-effie-case-library/) проверены [примеры кампаний Effie](https://www.effieinsights.com/en/sample-content). Без подписки доступна часть библиотеки. Прежний адрес каталога не отвечал за время проверки.
