@@ -1,4 +1,4 @@
-# Внешние ссылки. Внутренние проверяют сборка VitePress и rumdl (MD051, MD057): он же покрывает корневые файлы и docs/research/, которых нет в сборке.
+# Внешние ссылки. Внутренние проверяют сборка сайта и rumdl (MD051, MD057): он же покрывает корневые файлы и docs/research/, которых нет в сборке.
 # GITHUB_TOKEN берётся из окружения, чтобы не упираться в лимиты github.com.
 max_concurrency = 8
 max_retries = 3
@@ -7,7 +7,7 @@ timeout = 30
 cache = true
 max_cache_age = "1d"
 accept = ["200..=204", "429"]
-exclude_path = ["node_modules", "docs/.vitepress/dist", "docs/.vitepress/cache"]
+exclude_path = ["node_modules", "dist", ".astro"]
 # Ссылки на сам репозиторий отвечают 404, пока коммит не запушен.
 # Сайты ниже стоят за защитой от ботов (Cloudflare отвечает 403 с cf-mitigated: challenge)
 # любому автоматическому клиенту, хотя страницы открываются в браузере. Проверять их вручную.
@@ -33,6 +33,6 @@ exclude = [
   "^https://www.canva.com/",
   "^https://www\\.fer\\.unizg\\.hr/_download/repository/7_Do_You_Create_Your_Content_Yourself",
 ]
-# Только внешние ссылки: локальные пути вида /strategy/ — это маршруты VitePress, а не файлы.
+# Только внешние ссылки: локальные пути вида /strategy/ — это маршруты сайта, а не файлы.
 root_dir = "docs"
 scheme = ["http", "https"]
